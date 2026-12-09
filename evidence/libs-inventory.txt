@@ -1,0 +1,18 @@
+# Inventaris library native (split_config.arm64_v8a.apk)
+
+..                                     4096 bytes
+libaio.so                              42854056 bytes
+libandroidx.graphics.path.so           10096 bytes
+libcodec.so                            109872 bytes
+libdatastore_shared_counter.so         7784 bytes
+libf2c.so                              16117312 bytes
+libhev-socks5-tunnel.so                333320 bytes
+liblitevpn.so                          6775184 bytes
+libpolicy.so                           230648 bytes
+libruntime.so                          6927912 bytes
+libsqlcipher.so                        2275368 bytes
+libtun2socks.so                        203584 bytes
+
+# SHA256 base.apk & libaio.so
+d99b06748427872f12c6677fcf7a067460912e0008b2f1c66053244af48d33bf  /home/z/my-project/work/hc815/apk_raw/base.apk
+f512911fbcc630ef02623420846816a324d5aa43ae8fbe5abb3a6a7ba4d8da32  /home/z/my-project/work/hc815/apk_raw/split_config.arm64_v8a.apk
